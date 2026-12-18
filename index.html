@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I’m all ears: Selective listening in cocktail party soundscapes – INTERSPEECH 2027 Special Session</title>
+<meta name="description" content="Call for papers: special session at INTERSPEECH 2027 (São Paulo) on selective listening in cocktail party soundscapes, bringing together auditory attention decoding, target speaker extraction and hearing research.">
+<style>
+@font-face{font-family:"Inter";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/inter-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/inter-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/space-grotesk-latin-700-normal.woff2") format("woff2")}
+:root{--cream:#F5F0E6;--ink:#12202F;--teal:#1B6F80;--coral:#C93D22;--grey:#4A5866;--card:#DDEBEC}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.55}
+a{color:var(--teal)}
+a:hover{color:var(--coral)}
+.wrap{max-width:960px;margin:0 auto;padding:0 28px}
+.label{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin:0 0 14px}
+section{padding:44px 0}
+
+/* hero */
+.hero{padding:48px 0 24px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:22px;font-size:13px;font-weight:600;letter-spacing:.1em}
+.pill{background:var(--coral);color:#fff;padding:6px 14px;border-radius:999px;letter-spacing:.12em}
+h1{font-family:"Space Grotesk","Inter",sans-serif;font-weight:700;font-size:clamp(64px,12vw,128px);line-height:.88;letter-spacing:-.03em;margin:0 0 22px}
+.sub{font-size:clamp(22px,3vw,30px);line-height:1.25;font-weight:600;margin:0;max-width:460px}
+.hero svg{width:100%;height:auto;max-width:380px;justify-self:end}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;padding:11px 20px;border-radius:999px;border:2px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* intro */
+.lead{font-size:19px;max-width:760px;margin:0}
+
+/* communities */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:var(--card);border-radius:12px;padding:18px 20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;font-size:15px;line-height:1.4}
+
+/* topics */
+.topics{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+.topics li{break-inside:avoid;padding:5px 0 5px 20px;position:relative;font-size:16px}
+.topics li::before{content:"";position:absolute;left:2px;top:.85em;width:7px;height:7px;background:var(--ink)}
+
+/* timeline */
+.timeline-sec{background:var(--ink);color:var(--cream)}
+.timeline-sec .label{color:#8FC9D4}
+.timeline-sec a{color:#8FC9D4}
+.timeline{list-style:none;margin:0 0 28px;padding:0 0 0 28px;position:relative}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:3px;background:rgba(245,240,230,.25);border-radius:3px}
+.timeline li{position:relative;padding:8px 0 18px;display:grid;grid-template-columns:230px 1fr;gap:4px 24px}
+.timeline li::before{content:"";position:absolute;left:-28px;top:14px;width:17px;height:17px;border-radius:50%;background:var(--ink);border:3px solid #8FC9D4}
+.timeline li.key::before{border-color:#FF7A5C;background:#FF7A5C}
+.timeline .date{font-weight:600;font-size:18px}
+.timeline li.key .date{color:#FF7A5C}
+.timeline .what{font-size:18px}
+.timeline li.key .what{font-weight:600}
+.note{font-size:16px;margin:0 0 8px}
+
+/* organizers */
+.org{list-style:none;margin:0;padding:0}
+.org li{padding:6px 0;border-bottom:1px solid rgba(18,32,47,.15)}
+.org b{font-weight:600}
+.org span{color:var(--grey)}
+
+footer{padding:28px 0 48px;font-size:14px;color:var(--grey)}
+
+@media(max-width:760px){
+ .hero .wrap{grid-template-columns:1fr}
+ .hero svg{max-width:300px;justify-self:start}
+ .cards{grid-template-columns:1fr}
+ .topics{columns:1}
+ .timeline li{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="tags">
+        <span class="pill">CALL FOR PAPERS</span>
+        <span>SPECIAL SESSION · INTERSPEECH 2027 · SÃO PAULO</span>
+      </div>
+      <h1>I’m all<br>ears:</h1>
+      <p class="sub">Selective listening in cocktail party soundscapes</p>
+      <div class="cta">
+        <a class="btn primary" href="#dates">Important dates</a>
+        <a class="btn" href="https://interspeech2027.org/for_authors/prepare-a-submission/">Prepare a submission</a>
+      </div>
+    </div>
+    <svg aria-hidden="true" viewBox="0 0 340 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#1B6F80" stroke-width="4" opacity="0.5">
+        <path d="M 77.1 110.4 A 110 110 0 0 1 77.1 213.6"/>
+        <path d="M 147.8 72.8 A 190 190 0 0 1 147.8 251.2"/>
+      </g>
+      <path d="M 112.4 91.6 A 150 150 0 0 1 112.4 232.4" stroke="#C93D22" stroke-width="5"/>
+      <g transform="translate(144,8) scale(0.66)">
+        <path d="M 100 230 C 40 200 36 110 92 62 C 146 16 236 22 262 84 C 286 142 258 196 228 236 C 206 266 218 300 196 336 C 170 372 110 362 100 322 C 96 300 104 288 100 270" stroke="#12202F" stroke-width="12"/>
+        <path d="M 206 108 C 162 90 112 120 120 166 C 126 198 160 200 172 232 C 178 250 168 266 160 280" stroke="#12202F" stroke-width="10"/>
+        <path d="M 124 212 A 30 30 0 0 1 124 260" stroke="#C93D22" stroke-width="10"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <p class="label">About the session</p>
+    <p class="lead">Humans can pay auditory attention to a single voice in everyday soundscapes (so-called "cocktail party scenarios"). Developing hearing devices with the same capability requires three communities to work together. This special session at INTERSPEECH 2027 brings them into one room: Researchers who work on auditory attention decoding from brain signals, researchers who work on neuro-steered target speaker extraction, and engineers who work on hearing research.</p>
+  </div>
+</section>
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="label">Three communities · One session</p>
+    <div class="cards">
+      <div class="card"><h3>Computational neurosciences</h3><p>Auditory attention decoding (AAD) using brain signals</p></div>
+      <div class="card"><h3>Speech processing</h3><p>Neuro-steered target speaker extraction (TSE)</p></div>
+      <div class="card"><h3>Hearing research</h3><p>Sensors, hearing devices, and cochlear implants</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="label">We invite topics from the three fields <span style="color:#FF7A5C">AAD using brain signals</span>, <span style="color:#FF7A5C">neuro-steered TSE</span>, and <span style="color:#FF7A5C">hearing research</span>, including but not limited to:</p>
+    <ul class="topics">
+      <li>Neuro-steered speech enhancement</li>
+      <li>Subject-independent algorithms</li>
+      <li>Speaker-independent algorithms</li>
+      <li>Complex acoustic environments</li>
+      <li>Attention switches &amp; moving speakers</li>
+      <li>Speaker tracking</li>
+      <li>(Non-)causal, low-latency algorithms</li>
+      <li>Energy-efficiency and low computational costs</li>
+      <li>Self-supervised pre-training</li>
+      <li>Novel ML models, features, and strategies</li>
+      <li>Low-resource languages &amp; new databases</li>
+      <li>New speech perception evaluation metrics</li>
+      <li>Wearable and in-ear sensors for neural signals</li>
+      <li>Hearing devices &amp; cochlear implants</li>
+    </ul>
+  </div>
+</section>
+
+<section id="dates" class="timeline-sec">
+  <div class="wrap">
+    <p class="label">Important dates</p>
+    <ol class="timeline">
+      <li><span class="date">January 19, 2027</span><span class="what">Submission opens</span></li>
+      <li class="key"><span class="date">February 9, 2027</span><span class="what">Paper submission deadline</span></li>
+      <li><span class="date">February 16, 2027</span><span class="what">Paper update deadline</span></li>
+      <li><span class="date">April 13–20, 2027</span><span class="what">Rebuttal period</span></li>
+      <li><span class="date">June 2, 2027</span><span class="what">Acceptance notification</span></li>
+      <li><span class="date">June 9, 2027</span><span class="what">Camera-ready version</span></li>
+      <li><span class="date">Aug 29 - Sep 2, 2027</span><span class="what">Conference in São Paulo, Brazil</span></li>
+    </ol>
+    <p class="note">The latest updates can be found on the official INTERSPEECH 2027 call for papers: <a href="https://interspeech2027.org/calls/call_for_papers/">interspeech2027.org/calls/call_for_papers</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="label">How to submit</p>
+    <p class="lead" style="font-size:18px">Submit your paper through the INTERSPEECH 2027 submission system and choose this special session. Special session papers go through the regular INTERSPEECH review process. Information on preparing your submission: <a href="https://interspeech2027.org/for_authors/prepare-a-submission/">interspeech2027.org/for_authors/prepare-a-submission</a></p>
+  </div>
+</section>
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="label">Organizers</p>
+    <ul class="org">
+      <li><b>Marvin Borsdorf</b> <span>· University of Bremen, Bremen, Germany</span></li>
+      <li><b>Siqi Cai</b> <span>· Harbin Institute of Technology, Shenzhen, China</span></li>
+      <li><b>Tanja Schultz</b> <span>· University of Bremen, Bremen, Germany</span></li>
+      <li><b>Haizhou Li</b> <span>· The Chinese University of Hong Kong, Shenzhen, China</span></li>
+      <li><b>Satoshi Nakamura</b> <span>· The Chinese University of Hong Kong, Shenzhen, China</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Special session at INTERSPEECH 2027, São Paulo, Brazil. This page is maintained by the session organizers.</div>
+</footer>
+
+</body>
+</html>
